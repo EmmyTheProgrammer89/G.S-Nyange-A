@@ -1,73 +1,244 @@
+
 <!DOCTYPE html>
-<htmL>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>G.S Nyange</title>
-        <meta name="description" content="This is designed for the purpose of helping to track the school fees and school library">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="css/style.css">
-    </head>
-    <body>
-            <nav class="nav-links">
-                <div class="links">
-                <a href="index.html">Home</a>
-                 <a href="#">Books</a>
-                  <a href="Brow&Return.html">Borrow&Return</a>
-                   <a href="#">LibraryStatistics</a>
-                   <a href="schoolfees.html">School Fees</a>
-                 </div>
-                   <div>
-                 <button class="green">SIGN IN</button>
-                 </div>
-            </nav>
-            <section>
-            <h1>Issue With Book</h1>
-                <hr>
-    <p class="danger">This student has no issue with the book you can give him or her a book</p>
+<html lang="en">
 
-    <form>
-        <div class="edge">
-        <h1>Brow The Book If You haven't borrowed Before</h1>
-        </div>
-        <div>
-            <label class="lab"  for="name">Student Name: <input type="text" placeholder="Student Name"></label>
-        </div>
-<div>
-    <label class="lab"  for="number">Book Number: <input type="number" id="number" name="amount" placeholder="200" min="0" max="1000"></label>
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>G.S Nyange A - Borrow & Return</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav-links">
+
+        <div class="links">
+
+            <a href="index.html">Home</a>
+
+            <a href="#">Books</a>
+
+            <a href="Brow&Return.html">Borrow & Return</a>
+
+            <a href="#">Library Statistics</a>
+
+            <a href="schoolfees.html">School Fees</a>
 
         </div>
+
         <div>
-            <label class="lab" for="name">Book Name: <input type="text" placeholder="Chemisty"></label>
+            <button class="green">SIGN IN</button>
         </div>
-        <div>
-             <label class="lab" for="date">Date: <input type="date"></label>
-        </div>
-        <button class="btns" type="submit">Submit</buton>
-    </form>
-    </section>
-    <main>
-        
-        <h1 class="f">Return The Book</h1>
+
+    </nav>
+
+
+    <!-- Borrow Book Section -->
     <section>
-        <form>
-      <fieldset class="field">
-        <legend>Fill The Form</legend>
-        <label class="labs" for="name">Student Name: <input type="text" id="name"></label>
-         <label class="labs" for="name">Book Name: <input type="text" id="name"></label>
-        <label class="labs">Book Number: <input type="number" id="number"></label>
-        <label class="labs" for="condition">Condition of the Book<select>
-          <option>Good</option>
-             <option>Bad</option>
-             <option>Damaged</option>
-          </select>
-        </label>
-           <label class="labs" for="date">Submission Date: <input type="date"></label>
-        <div class="butn">
-        <button>Record</button>
-        </div>
-      </fieldset>
-    </form>
+
+        <h1>Issue With Book</h1>
+
+        <hr>
+
+        <p class="danger">
+            This student has no issue with the book.
+            You can give him or her a book.
+        </p>
+
+
+        <form id="borrowForm">
+
+            <div class="edge">
+
+                <h1>
+                    Borrow The Book If You Haven't Borrowed Before
+                </h1>
+
+            </div>
+
+
+            <div>
+
+                <label class="lab" for="borrowStudent">
+                    Student Name:
+
+                    <input
+                        type="text"
+                        id="borrowStudent"
+                        placeholder="Student Name"
+                        required
+                    >
+
+                </label>
+
+            </div>
+
+
+            <div>
+
+                <label class="lab" for="borrowNumber">
+                    Book Number:
+
+                    <input
+                        type="number"
+                        id="borrowNumber"
+                        placeholder="200"
+                        min="1"
+                        required
+                    >
+
+                </label>
+
+            </div>
+
+
+            <div>
+
+                <label class="lab" for="borrowBook">
+                    Book Name:
+
+                    <input
+                        type="text"
+                        id="borrowBook"
+                        placeholder="Chemistry"
+                        required
+                    >
+
+                </label>
+
+            </div>
+
+
+            <div>
+
+                <label class="lab" for="borrowDate">
+                    Date:
+
+                    <input
+                        type="date"
+                        id="borrowDate"
+                        required
+                    >
+
+                </label>
+
+            </div>
+
+
+            <button class="btns" type="submit">
+                Submit
+            </button>
+
+        </form>
+
     </section>
+
+
+    <!-- Return Book Section -->
+    <main>
+
+        <h1 class="f">Return The Book</h1>
+
+        <section>
+
+            <form id="returnForm">
+
+                <fieldset class="field">
+
+                    <legend>Fill The Form</legend>
+
+
+                    <label class="labs" for="returnStudent">
+                        Student Name:
+
+                        <input
+                            type="text"
+                            id="returnStudent"
+                            required
+                        >
+
+                    </label>
+
+
+                    <label class="labs" for="returnBook">
+                        Book Name:
+
+                        <input
+                            type="text"
+                            id="returnBook"
+                            required
+                        >
+
+                    </label>
+
+
+                    <label class="labs" for="returnNumber">
+                        Book Number:
+
+                        <input
+                            type="number"
+                            id="returnNumber"
+                            min="1"
+                            required
+                        >
+
+                    </label>
+
+
+                    <label class="labs" for="condition">
+                        Condition of the Book:
+
+                        <select id="condition" required>
+
+                            <option value="Good">Good</option>
+
+                            <option value="Bad">Bad</option>
+
+                            <option value="Damaged">Damaged</option>
+
+                        </select>
+
+                    </label>
+
+
+                    <label class="labs" for="returnDate">
+                        Submission Date:
+
+                        <input
+                            type="date"
+                            id="returnDate"
+                            required
+                        >
+
+                    </label>
+
+
+                    <div class="butn">
+
+                        <button type="submit">
+                            Record
+                        </button>
+
+                    </div>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
     </main>
-            </body>
+
+
+    <!-- JavaScript -->
+    <script src="js/library.js"></script>
+
+</body>
+
+</html>
