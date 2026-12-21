@@ -1,95 +1,262 @@
+
 <!DOCTYPE html>
-<htmL>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>G.S Nyange</title>
-        <meta name="description" content="This is designed for the purpose of helping to track the school fees and school library">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="css/style.css">
-    </head>
-    <body>
-            <nav class="nav-links">
-                <div class="links">
-                <a href="index.html">Home</a>
-                 <a href="#">Books</a>
-                  <a href="Brow&Return.html">Borrow&Return</a>
-                   <a href="#">LibraryStatistics</a>
-                    <a href="schoolfees.html">School Fees</a>
-                 </div>
-                   <div>
-                 <button class="green">SIGN IN</button>
-                 </div>
-            </nav>
-            <main>
-                <header class="emm">
-  <h1>School Fees & Student Records</h1>
-  <div class="term">
-    <select>
-      <option>Term 1</option>
-      <option>Term 2</option>
-      <option>Term 3</option>
-    </select>
-    2026-2027 | Staff Portal
-  </div>
-</header>
-<main>
-  <section class="cards">
-                 <div>
-             <div class="card">
-  <div class="card-text">Total Student</div>
-  <div class="card-number">600</div>
-             </div>
-    <div class="card">
-  <div class="card-text">Total Expected</div>
-  <div class="card-number">11,400,000 RWF </div>
-    </div>
-                   </div>
-               <div>
-    <div class="card">
-  <div class="card-text">Total paid</div>
-  <div class="card-number">9,000,060 RWF </div>
-    </div>
-    <div class="card">
-  <div class="card-text">Total Remaining</div>
-  <div class="card-number">2,399,940 RWF </div>
-    </div>
-                 </div>
-  </section>
-  <section>
-    <h1>Paying School Fees</h1>
-    <form class="method">
-      <div>
-        <label class="chld" for="ID">Student ID: <input type="number"placeholder=" 330412260084" required></label>
-         <label class="chld" for="grade">Class/Grade: <select>
-           <option>Primary</option>
-           <option>Secondary</option>
-         </select>
-         </label>
-        <label class="chld" for="year">Academic Year: <select>
-           <option>Term-1 2026-2027</option>
-           <option> Term-2 2026-2027</option>
-           <option> Term-3 2026-2027</option>
-         </select>
-         </label>
-       <label class="chld" for="purpose">Payment Purpose <select>
-           <option>School Fees</option>
-           <option>Uniform</option>
-         </select>
-         </label>
-      </div>
-      <div>
-        <label class="block">Student Name<input type="text" placeholder="munyeshyaka emmanuel" required></label>
-        <label class="block">Parent/Guradian Name: <input type="text" placeholder="Nkurunzima emmanuel" required></label>
-         <label class="block">Parent/Guradian Tel Number: <input type="tel" placeholder="0782793943" required></label>
-        <label class="block">Amount Paid: <input type="number" min="100" max="100000" placeholder="12 000 RWF" required></label>
-        <label class="block">Payment Date: <input type="date" required></label>
-        <div>
-          <button type="submit">Record</button>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Fees Management - G.S Nyange A</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav-links">
+        <h2>G.S NYANGE A</h2>
+
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="Brow&Return.html">Library</a>
+            <a href="schoolfees.html">School Fees</a>
+            <a href="index.html">Staff Login</a>
         </div>
-      </div>
-    </form>
-  </section>
-</main>  
-  </body>
+    </nav>
+
+    <!-- Main Heading -->
+    <header class="fees-header">
+        <h1>School Fees Management System</h1>
+        <p>Manage, record and track students' school fee payments.</p>
+    </header>
+
+    <main class="fees-container">
+
+        <!-- Dashboard Summary -->
+        <section class="fees-dashboard">
+
+            <h2>School Fees Overview</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <p class="card-text">Total Students</p>
+                    <h2 class="card-number" id="totalStudents">600</h2>
+                </div>
+
+                <div class="card">
+                    <p class="card-text">Expected School Fees</p>
+                    <h2 class="card-number" id="totalExpected">
+                        11,400,000 RWF
+                    </h2>
+                </div>
+
+                <div class="card">
+                    <p class="card-text">Total Fees Paid</p>
+                    <h2 class="card-number" id="totalPaid">
+                        0 RWF
+                    </h2>
+                </div>
+
+                <div class="card">
+                    <p class="card-text">Remaining Balance</p>
+                    <h2 class="card-number" id="totalRemaining">
+                        11,400,000 RWF
+                    </h2>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Payment Registration -->
+        <section class="payment-section">
+
+            <h2>Register Student Payment</h2>
+
+            <p>
+                Enter the student's information below to record a payment.
+            </p>
+
+            <form id="feeForm">
+
+                <div class="fee-form-grid">
+
+                    <div class="field">
+                        <label for="studentId">Student ID</label>
+                        <input
+                            type="text"
+                            id="studentId"
+                            placeholder="Enter student ID"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="studentName">Student Name</label>
+                        <input
+                            type="text"
+                            id="studentName"
+                            placeholder="Enter student name"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="grade">Class</label>
+                        <select id="grade" required>
+                            <option value="">Select Class</option>
+                            <option value="S1">Senior 1</option>
+                            <option value="S2">Senior 2</option>
+                            <option value="S3">Senior 3</option>
+                            <option value="S4">Senior 4</option>
+                            <option value="S5">Senior 5</option>
+                            <option value="S6">Senior 6</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="academicYear">Academic Year</label>
+                        <select id="academicYear" required>
+                            <option value="">Select Academic Year</option>
+                            <option value="2026-2027">2026 - 2027</option>
+                            <option value="2027-2028">2027 - 2028</option>
+                            <option value="2028-2029">2028 - 2029</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="termSelect">Term</label>
+                        <select id="termSelect" required>
+                            <option value="">Select Term</option>
+                            <option value="Term 1">Term 1</option>
+                            <option value="Term 2">Term 2</option>
+                            <option value="Term 3">Term 3</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="purpose">Payment Purpose</label>
+                        <select id="purpose" required>
+                            <option value="">Select Purpose</option>
+                            <option value="School Fees">School Fees</option>
+                            <option value="Uniform">School Uniform</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="parentName">Parent / Guardian Name</label>
+                        <input
+                            type="text"
+                            id="parentName"
+                            placeholder="Enter parent name"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="parentPhone">Parent / Guardian Phone</label>
+                        <input
+                            type="tel"
+                            id="parentPhone"
+                            placeholder="Enter phone number"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="amountPaid">Amount Paid (RWF)</label>
+                        <input
+                            type="number"
+                            id="amountPaid"
+                            min="1"
+                            step="1"
+                            placeholder="Enter amount"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="paymentDate">Payment Date</label>
+                        <input
+                            type="date"
+                            id="paymentDate"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="payment-buttons">
+                    <button type="submit" class="butn">
+                        Record Payment
+                    </button>
+
+                    <button type="reset" class="butn">
+                        Clear Form
+                    </button>
+                </div>
+
+                <p id="feeMessage" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Payment History -->
+        <section class="history-section">
+
+            <h2>Student Payment History</h2>
+
+            <p>
+                Search for a student's previous payment records.
+            </p>
+
+            <div class="search-area">
+                <input
+                    type="search"
+                    id="paymentSearch"
+                    placeholder="Search by student name or ID..."
+                >
+            </div>
+
+            <div class="table-container">
+
+                <table class="payment-table">
+
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Student Name</th>
+                            <th>Class</th>
+                            <th>Purpose</th>
+                            <th>Term</th>
+                            <th>Amount Paid</th>
+                            <th>Payment Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="paymentHistoryBody">
+                        <tr>
+                            <td colspan="7">
+                                No payment records available yet.
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="fees-footer">
+        <p>
+            &copy; 2026 G.S Nyange A School Management System.
+        </p>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
 </html>
