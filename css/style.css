@@ -399,3 +399,111 @@ legend {
     }
 
 }
+
+/* LOGIN WINDOW */
+
+.login-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.login-box {
+    background: white;
+    padding: 30px;
+    width: 350px;
+    max-width: 90%;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px black;
+    position: relative;
+}
+
+.login-box h2 {
+    text-align: center;
+    color: green;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.login-box label {
+    display: block;
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+.login-box input {
+    width: 100%;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+.login-box button[type="submit"] {
+    width: 100%;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+.close-login {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    font-size: 25px;
+}
+
+.login-message {
+    margin-top: 10px;
+}
+
+/* DASHBOARD */
+
+.dashboard-home {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f0f8f0;
+}
+
+.dashboard-home h1 {
+    color: green;
+}
+
+.dashboard-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.dashboard-actions a {
+    background: green;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.dashboard-actions a:hover {
+    background: darkgreen;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.history {
+    padding: 25px;
+    line-height: 1.7;
+}
+
