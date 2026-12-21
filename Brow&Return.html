@@ -4,9 +4,7 @@
 
 <head>
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>G.S Nyange A - Borrow & Return</title>
 
@@ -15,7 +13,7 @@
 
 <body>
 
-    <!-- Navigation -->
+    <!-- NAVIGATION -->
     <nav class="nav-links">
 
         <div class="links">
@@ -32,14 +30,14 @@
 
         </div>
 
-        <div>
-            <button class="green">SIGN IN</button>
-        </div>
+        <a href="index.html" class="green">
+            STAFF LOGIN
+        </a>
 
     </nav>
 
 
-    <!-- Borrow Book Section -->
+    <!-- BORROW BOOK SECTION -->
     <section>
 
         <h1>Issue With Book</h1>
@@ -47,8 +45,7 @@
         <hr>
 
         <p class="danger">
-            This student has no issue with the book.
-            You can give him or her a book.
+            Check the student's borrowing records before issuing a book.
         </p>
 
 
@@ -57,7 +54,7 @@
             <div class="edge">
 
                 <h1>
-                    Borrow The Book If You Haven't Borrowed Before
+                    Borrow The Book
                 </h1>
 
             </div>
@@ -66,12 +63,13 @@
             <div>
 
                 <label class="lab" for="borrowStudent">
+
                     Student Name:
 
                     <input
                         type="text"
                         id="borrowStudent"
-                        placeholder="Student Name"
+                        placeholder="Enter student name"
                         required
                     >
 
@@ -83,12 +81,13 @@
             <div>
 
                 <label class="lab" for="borrowNumber">
+
                     Book Number:
 
                     <input
                         type="number"
                         id="borrowNumber"
-                        placeholder="200"
+                        placeholder="Enter book number"
                         min="1"
                         required
                     >
@@ -101,12 +100,13 @@
             <div>
 
                 <label class="lab" for="borrowBook">
+
                     Book Name:
 
                     <input
                         type="text"
                         id="borrowBook"
-                        placeholder="Chemistry"
+                        placeholder="Enter book name"
                         required
                     >
 
@@ -118,7 +118,8 @@
             <div>
 
                 <label class="lab" for="borrowDate">
-                    Date:
+
+                    Borrowing Date:
 
                     <input
                         type="date"
@@ -132,7 +133,7 @@
 
 
             <button class="btns" type="submit">
-                Submit
+                Record Borrowing
             </button>
 
         </form>
@@ -140,10 +141,13 @@
     </section>
 
 
-    <!-- Return Book Section -->
+    <!-- RETURN BOOK SECTION -->
     <main>
 
-        <h1 class="f">Return The Book</h1>
+        <h1 class="f">
+            Return The Book
+        </h1>
+
 
         <section>
 
@@ -151,15 +155,17 @@
 
                 <fieldset class="field">
 
-                    <legend>Fill The Form</legend>
+                    <legend>Return Book Details</legend>
 
 
                     <label class="labs" for="returnStudent">
+
                         Student Name:
 
                         <input
                             type="text"
                             id="returnStudent"
+                            placeholder="Enter student name"
                             required
                         >
 
@@ -167,11 +173,13 @@
 
 
                     <label class="labs" for="returnBook">
+
                         Book Name:
 
                         <input
                             type="text"
                             id="returnBook"
+                            placeholder="Enter book name"
                             required
                         >
 
@@ -179,11 +187,13 @@
 
 
                     <label class="labs" for="returnNumber">
+
                         Book Number:
 
                         <input
                             type="number"
                             id="returnNumber"
+                            placeholder="Enter book number"
                             min="1"
                             required
                         >
@@ -192,6 +202,7 @@
 
 
                     <label class="labs" for="condition">
+
                         Condition of the Book:
 
                         <select id="condition" required>
@@ -208,6 +219,7 @@
 
 
                     <label class="labs" for="returnDate">
+
                         Submission Date:
 
                         <input
@@ -222,7 +234,7 @@
                     <div class="butn">
 
                         <button type="submit">
-                            Record
+                            Record Return
                         </button>
 
                     </div>
@@ -236,8 +248,8 @@
     </main>
 
 
-    <!-- JavaScript -->
-    <script src="js/library.js"></script>
+    <!-- SHARED JAVASCRIPT -->
+    <script src="js/app.js"></script>
 
 </body>
 
