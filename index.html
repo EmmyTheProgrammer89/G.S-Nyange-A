@@ -3,101 +3,120 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>G.S Nyange A</title>
-
-    <meta name="description"
-          content="A digital platform for managing school library books and school fees">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G.S Nyange A Management System</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <nav class="nav-links">
 
+    <nav class="nav-links">
         <div class="links">
             <a href="index.html">Home</a>
-            <a href="books.html">Books</a>
-            <a href="Brow&Return.html">Borrow & Return</a>
-            <a href="statistics.html">Library Statistics</a>
+            <a href="Brow&Return.html">Library</a>
             <a href="schoolfees.html">School Fees</a>
         </div>
-
-        <div>
-            <button class="green" id="signInBtn">
-                SIGN IN
-            </button>
-        </div>
-
+        <button class="green" id="loginButton">SIGN IN</button>
     </nav>
+
     <div class="container">
-
         <div class="text-section">
-
             <h1>G.S Nyange A Library Tracking System</h1>
 
             <p>
-                Welcome to the School Library Book Tracking System,
-                a digital platform designed to simplify the management
-                and tracking of library books. The system helps users
-                monitor available books, record borrowed books,
-                identify students who have borrowed books, and track
-                book return dates. Its main purpose is to improve book
-                accountability, reduce the loss of library materials,
-                and make library management more efficient and organized.
+                Welcome to the School Library Book Tracking System, a digital
+                platform designed to simplify the management and tracking of
+                library books. The system helps users monitor available books,
+                record borrowed books, identify students who have borrowed
+                books, and track book return dates. Its main purpose is to
+                improve book accountability, reduce the loss of library
+                materials, and make library management more efficient and
+                organized.
             </p>
-
         </div>
 
         <div class="image-section">
-
-            <img src="images/brow.png"
-                 alt="Student browsing library books">
-
+            <img src="images/brow.png" alt="School library">
         </div>
-
     </div>
-    <section>
 
-        <h1>The History Of G.S Nyange A</h1>
+    <section class="history">
+        <h1>The History of G.S Nyange A</h1>
 
         <p>
-            Groupe Scolaire Nyange A is an educational institution
-            located in Nyange Sector, Ngororero District, in Rwanda's
-            Western Province. The school is part of the educational
-            development of the Nyange community, providing learning
-            opportunities to children and young people at different
-            levels of education.
-
-            The school operates as a government-aided day school,
-            offering pre-primary, primary and secondary education.
-            It plays an important role in developing knowledge,
-            skills and values among learners and preparing them
-            to contribute positively to society.
-
-            G.S Nyange A is situated in a community with a rich
-            historical and cultural background, close to Nyange
-            Catholic Parish, which was established in 1943.
-            Today, the school remains part of the educational
-            landscape of Nyange Sector.
+            Groupe Scolaire Nyange A is an educational institution located in
+            Nyange Sector, Ngororero District, in Rwanda's Western Province.
+            The school is part of the educational development of the Nyange
+            community, providing learning opportunities to children and young
+            people at different levels of education.
         </p>
 
+        <p>
+            The school operates as a government-aided day school, offering
+            pre-primary, primary and secondary education. It plays an important
+            role in developing knowledge, skills and values among learners and
+            preparing them to contribute positively to society.
+        </p>
+
+        <p>
+            G.S Nyange A is situated in a community with a rich historical and
+            cultural background, close to Nyange Catholic Parish, which was
+            established in 1943. Today, the school remains part of the
+            educational landscape of Nyange Sector.
+        </p>
     </section>
-    <div class="btn">
 
-        <button onclick="location.href='Brow&Return.html'">
-            Borrow
-        </button>
+    <!-- Login window -->
+    <div class="login-overlay" id="loginOverlay">
+        <div class="login-box">
+            <button class="close-login" id="closeLogin">&times;</button>
 
-        <button onclick="location.href='Brow&Return.html'">
-            Return
-        </button>
+            <h2>Staff Login</h2>
+            <p>Sign in to access your department.</p>
 
+            <form id="loginForm">
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter username"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter password"
+                    required
+                >
+
+                <button type="submit">LOGIN</button>
+
+                <p id="loginMessage" class="login-message"></p>
+            </form>
+        </div>
     </div>
 
-    <script src="js/home.js"></script>
+    <!-- Dashboard shown after login -->
+    <section class="dashboard-home" id="dashboardHome" hidden>
+        <h1 id="welcomeMessage"></h1>
+        <p id="roleMessage"></p>
+
+        <div class="dashboard-actions">
+            <a href="Brow&Return.html" id="libraryLink">
+                Open Library Management
+            </a>
+
+            <a href="schoolfees.html" id="feesLink">
+                Open School Fees Management
+            </a>
+        </div>
+
+        <button id="logoutButton">LOG OUT</button>
+    </section>
+
+    <script src="js/login.js"></script>
+    <script src="js/dashboard.js"></script>
 
 </body>
 </html>
