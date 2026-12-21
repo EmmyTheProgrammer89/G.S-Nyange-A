@@ -1,27 +1,41 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>G.S Nyange A Management System</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
+    <!-- NAVIGATION -->
     <nav class="nav-links">
+
         <div class="links">
             <a href="index.html">Home</a>
-             <a href="books.html">Books</a>
-            <a href="Brow&Return.html">Library</a>
-             <a href="statistics.html">Library Statistics</a>
+            <a href="#">Books</a>
+            <a href="Brow&Return.html">Borrow & Return</a>
+            <a href="#">Library Statistics</a>
             <a href="schoolfees.html">School Fees</a>
         </div>
-        <button class="green" id="loginButton">SIGN IN</button>
+
+        <button class="green" id="loginButton" type="button">
+            SIGN IN
+        </button>
+
     </nav>
 
+
+    <!-- HOMEPAGE INTRODUCTION -->
     <div class="container">
+
         <div class="text-section">
+
             <h1>G.S Nyange A Library Tracking System</h1>
 
             <p>
@@ -34,14 +48,21 @@
                 materials, and make library management more efficient and
                 organized.
             </p>
+
         </div>
 
         <div class="image-section">
+
             <img src="images/brow.png" alt="School library">
+
         </div>
+
     </div>
 
+
+    <!-- SCHOOL HISTORY -->
     <section class="history">
+
         <h1>The History of G.S Nyange A</h1>
 
         <p>
@@ -65,29 +86,46 @@
             established in 1943. Today, the school remains part of the
             educational landscape of Nyange Sector.
         </p>
-    </section>
-       <div class="btn">
 
-        <button onclick="location.href='Brow&Return.html'">
+    </section>
+
+
+    <!-- HOMEPAGE BUTTONS -->
+    <div class="btn">
+
+        <button type="button"
+            onclick="location.href='Brow&Return.html'">
             Borrow
         </button>
 
-        <button onclick="location.href='Brow&Return.html'">
+        <button type="button"
+            onclick="location.href='Brow&Return.html'">
             Return
         </button>
 
     </div>
 
-    <!-- Login window -->
+
+    <!-- STAFF LOGIN WINDOW -->
     <div class="login-overlay" id="loginOverlay">
+
         <div class="login-box">
-            <button class="close-login" id="closeLogin">&times;</button>
+
+            <button
+                class="close-login"
+                id="closeLogin"
+                type="button">
+                &times;
+            </button>
 
             <h2>Staff Login</h2>
+
             <p>Sign in to access your department.</p>
 
             <form id="loginForm">
+
                 <label for="username">Username</label>
+
                 <input
                     type="text"
                     id="username"
@@ -96,6 +134,7 @@
                 >
 
                 <label for="password">Password</label>
+
                 <input
                     type="password"
                     id="password"
@@ -103,33 +142,52 @@
                     required
                 >
 
-                <button type="submit">LOGIN</button>
+                <button type="submit">
+                    LOGIN
+                </button>
 
-                <p id="loginMessage" class="login-message"></p>
+                <p
+                    id="loginMessage"
+                    class="login-message"
+                    aria-live="polite">
+                </p>
+
             </form>
+
         </div>
+
     </div>
 
-    <!-- Dashboard shown after login -->
+
+    <!-- STAFF DASHBOARD -->
     <section class="dashboard-home" id="dashboardHome" hidden>
+
         <h1 id="welcomeMessage"></h1>
+
         <p id="roleMessage"></p>
 
         <div class="dashboard-actions">
-            <a href="Brow&Return.html" id="libraryLink">
+
+            <a href="Brow&Return.html" id="libraryLink" hidden>
                 Open Library Management
             </a>
 
-            <a href="schoolfees.html" id="feesLink">
+            <a href="schoolfees.html" id="feesLink" hidden>
                 Open School Fees Management
             </a>
+
         </div>
 
-        <button id="logoutButton">LOG OUT</button>
+        <button id="logoutButton" type="button">
+            LOG OUT
+        </button>
+
     </section>
 
-    <script src="js/login.js"></script>
-    <script src="js/dashboard.js"></script>
+
+    <!-- SHARED JAVASCRIPT -->
+    <script src="js/app.js"></script>
 
 </body>
+
 </html>
