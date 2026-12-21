@@ -1,48 +1,103 @@
+
 <!DOCTYPE html>
-<htmL>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>G.S Nyange</title>
-        <meta name="description" content="This is designed for the purpose of helping to track the school fees and school library">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="css/style.css">
-    </head>
-    <body>
-            <nav class="nav-links">
-                <div class="links">
-                <a href="index.html">Home</a>
-                 <a href="#">Books</a>
-                  <a href="Brow&Return.html">Borrow&Return</a>
-                   <a href="#">LibraryStatistics</a>
-                    <a href="schoolfees.html">School Fees</a>
-                 </div>
-                   <div>
-                 <button class="green">SIGN IN</button>
-                 </div>
-            </nav>
-        <div class="container">
-            <div class="text-section">
-    <h1>G.S Nyange A Library Tracking System</h1>
-    <p>Welcome to the School Library Book Tracking System, a digital platform designed <br>to simplify the management and tracking of library books. The system helps users monitor <br>available books, record borrowed books, identify students who have borrowed books,<br> and track book return dates. Its main purpose is to improve book accountability, reduce the loss<br> of library materials, and make library management more efficient and organized.</p>
-            </div>
-            <div class="image-section">
-    <img src="images/brow.png">
-     </div>
-     </div>
-     <section>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>G.S Nyange A</title>
+
+    <meta name="description"
+          content="A digital platform for managing school library books and school fees">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="nav-links">
+
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="Brow&Return.html">Borrow & Return</a>
+            <a href="statistics.html">Library Statistics</a>
+            <a href="schoolfees.html">School Fees</a>
+        </div>
+
+        <div>
+            <button class="green" id="signInBtn">
+                SIGN IN
+            </button>
+        </div>
+
+    </nav>
+    <div class="container">
+
+        <div class="text-section">
+
+            <h1>G.S Nyange A Library Tracking System</h1>
+
+            <p>
+                Welcome to the School Library Book Tracking System,
+                a digital platform designed to simplify the management
+                and tracking of library books. The system helps users
+                monitor available books, record borrowed books,
+                identify students who have borrowed books, and track
+                book return dates. Its main purpose is to improve book
+                accountability, reduce the loss of library materials,
+                and make library management more efficient and organized.
+            </p>
+
+        </div>
+
+        <div class="image-section">
+
+            <img src="images/brow.png"
+                 alt="Student browsing library books">
+
+        </div>
+
+    </div>
+    <section>
+
         <h1>The History Of G.S Nyange A</h1>
-        <p>History of G.S Nyange A
 
-Groupe Scolaire Nyange A is an educational institution located in<br> Nyange Sector, Ngororero District, in Rwanda's Western Province.<br> The school is part of the educational development of the Nyange community,<br> providing learning opportunities to children and young people at different levels of education.<br>
+        <p>
+            Groupe Scolaire Nyange A is an educational institution
+            located in Nyange Sector, Ngororero District, in Rwanda's
+            Western Province. The school is part of the educational
+            development of the Nyange community, providing learning
+            opportunities to children and young people at different
+            levels of education.
 
-The school operates as a government-aided day school, offering pre-primary, primary and secondary education.<br> It plays an important role in developing knowledge, skills and values among learners and<br> preparing them to contribute positively to society.<br>
+            The school operates as a government-aided day school,
+            offering pre-primary, primary and secondary education.
+            It plays an important role in developing knowledge,
+            skills and values among learners and preparing them
+            to contribute positively to society.
 
-G.S Nyange A is situated in a community with a rich historical and cultural background,<br> close to Nyange Catholic Parish, which was established in 1943. Today, <br>the school remains part of the educational landscape of Nyange Sector.</p>
-     </section>
-     <div class="btn">
-        <button>Borrow</button>
-        <button>Return</button>
-     </div>
-    </body>
+            G.S Nyange A is situated in a community with a rich
+            historical and cultural background, close to Nyange
+            Catholic Parish, which was established in 1943.
+            Today, the school remains part of the educational
+            landscape of Nyange Sector.
+        </p>
+
+    </section>
+    <div class="btn">
+
+        <button onclick="location.href='Brow&Return.html'">
+            Borrow
+        </button>
+
+        <button onclick="location.href='Brow&Return.html'">
+            Return
+        </button>
+
+    </div>
+
+    <script src="js/home.js"></script>
+
+</body>
 </html>
