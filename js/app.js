@@ -69,7 +69,7 @@ function showMessage(id, message, success = true) {
 const staffAccounts = [
     {
         username: "librarian",
-        password: "library123",
+        password: "NyangeLib2027",
         role: "Librarian"
     },
     {
